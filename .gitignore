@@ -1,0 +1,7 @@
+# Probe/runtime artifacts
+probe.log
+*.local.json
+
+# OS noise
+Thumbs.db
+.DS_Store

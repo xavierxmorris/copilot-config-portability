@@ -1,0 +1,14 @@
+{
+  "hooks": {
+    "PreToolUse": [
+      {
+        "type": "command",
+        "command": "pwsh -NoProfile -File \"$env:USERPROFILE/.copilot/hooks/guard.ps1\"",
+        "windows": "pwsh -NoProfile -File \"$env:USERPROFILE\\.copilot\\hooks\\guard.ps1\"",
+        "linux": "\"$HOME/.copilot/hooks/guard.sh\"",
+        "osx": "\"$HOME/.copilot/hooks/guard.sh\"",
+        "timeout": 15
+      }
+    ]
+  }
+}
