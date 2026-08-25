@@ -13,13 +13,12 @@ applyTo: "**"
 - Prefer explicit types over inference in public APIs.
 
 <!--
-  `applyTo` is a no-op for Copilot CLI (which applies these to all sessions
-  unconditionally) but is load-bearing for VS Code, which will NOT auto-apply
-  instructions when `applyTo` is absent. Keep it.
+  `applyTo` is a no-op for Copilot CLI and the Copilot App (both apply user
+  instructions unconditionally — verified 2026-08-25) but is load-bearing for
+  VS Code, which will NOT auto-apply instructions when `applyTo` is absent.
+  Keep it: it costs nothing on two surfaces and silently disables the
+  instructions on the third.
 
-  Prefer this location over ~/.copilot/copilot-instructions.md, which is
-  CLI-only and is not read by VS Code.
-
-  App consumption of this path is unverified — mirror anything critical into
-  App settings -> General.
+  Prefer this location over ~/.copilot/copilot-instructions.md. Both are read
+  by CLI and the App, but only this one is read by VS Code.
 -->

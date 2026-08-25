@@ -191,9 +191,11 @@ These remain documented-but-unverified here:
   If you are building a security gate, that is the gap to design around.
 - **Plugin-contributed hooks in the App.** Largely moot given user-level hooks
   reach the App directly.
-- **App consumption of `~/.copilot/instructions/`.** The App documents global
-  instructions via app settings → General, and does not mention the file
-  location.
+- **App consumption of `~/.copilot/instructions/`.** Now **verified** — see
+  [instruction-portability-findings.md](instruction-portability-findings.md).
+  Both `~/.copilot/instructions/*.instructions.md` and
+  `~/.copilot/copilot-instructions.md` are loaded by the App, with or without
+  `applyTo`, despite the App docs mentioning neither.
 
 ## What is documented to flow CLI → App
 
@@ -205,7 +207,9 @@ From [Customizing the GitHub Copilot app](https://docs.github.com/en/copilot/how
   are automatically available in the GitHub Copilot app."
 
 Instructions notably do **not** get that sentence; the App routes global
-instructions through app settings → General.
+instructions through app settings → General. Despite that omission, the App
+**does** load both user-level instruction files — see
+[instruction-portability-findings.md](instruction-portability-findings.md).
 
 ## Sources
 
